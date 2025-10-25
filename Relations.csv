@@ -1,0 +1,171 @@
+from_node,relationship,to_node
+Tomato,ATTACKED_BY,Aphid
+Tomato,ATTACKED_BY,Whitefly
+Tomato,CAUSES,Leaf Curl
+Tomato,CONTROLLED_BY,Neem Oil
+Tomato,CONTROLLED_BY,Chemical Pesticide A
+Tomato,GROWN_IN,Tamil Nadu
+Tomato,GROWN_IN,Punjab
+
+Paddy,ATTACKED_BY,Brown Planthopper
+Paddy,ATTACKED_BY,Stem Borer
+Paddy,CAUSES,Rice Blast
+Paddy,CONTROLLED_BY,Chemical Pesticide A
+Paddy,CONTROLLED_BY,Biological Control
+Paddy,GROWN_IN,Punjab
+Paddy,GROWN_IN,Uttar Pradesh
+
+Cotton,ATTACKED_BY,Pink Bollworm
+Cotton,ATTACKED_BY,Whitefly
+Cotton,CAUSES,Leaf Curl Virus
+Cotton,CONTROLLED_BY,Neem Oil
+Cotton,GROWN_IN,Maharashtra
+Cotton,GROWN_IN,Gujarat
+
+Maize,ATTACKED_BY,Armyworm
+Maize,ATTACKED_BY,Leaf Miner
+Maize,CAUSES,Fungal Blight
+Maize,CONTROLLED_BY,Biological Control
+Maize,CONTROLLED_BY,Crop Rotation
+Maize,GROWN_IN,Karnataka
+Maize,GROWN_IN,Andhra Pradesh
+
+Soybean,ATTACKED_BY,Thrips
+Soybean,ATTACKED_BY,Red Palm Weevil
+Soybean,CAUSES,Leaf Spot
+Soybean,CONTROLLED_BY,Neem Cake
+Soybean,GROWN_IN,Madhya Pradesh
+Soybean,GROWN_IN,Maharashtra
+
+Groundnut,ATTACKED_BY,Termite
+Groundnut,ATTACKED_BY,Caterpillar
+Groundnut,CAUSES,Wilt
+Groundnut,CONTROLLED_BY,Insecticidal Soap
+Groundnut,GROWN_IN,Gujarat
+Groundnut,GROWN_IN,Tamil Nadu
+
+Banana,ATTACKED_BY,Fruit Fly
+Banana,ATTACKED_BY,Coconut Bug
+Banana,CAUSES,Fruit Rot
+Banana,CONTROLLED_BY,Pheromone Traps
+Banana,GROWN_IN,Kerala
+Banana,GROWN_IN,Karnataka
+
+Wheat,ATTACKED_BY,Leafhopper
+Wheat,ATTACKED_BY,Armyworm
+Wheat,CAUSES,Rust
+Wheat,CONTROLLED_BY,Chemical Pesticide B
+Wheat,GROWN_IN,Punjab
+Wheat,GROWN_IN,Haryana
+
+Rice,ATTACKED_BY,Brown Planthopper
+Rice,ATTACKED_BY,Stem Borer
+Rice,CAUSES,Rice Blast
+Rice,CONTROLLED_BY,Biological Control
+Rice,GROWN_IN,Uttar Pradesh
+Rice,GROWN_IN,Bihar
+
+Sugarcane,ATTACKED_BY,White Grub
+Sugarcane,ATTACKED_BY,Termite
+Sugarcane,CAUSES,Damping Off
+Sugarcane,CONTROLLED_BY,Neem Oil
+Sugarcane,GROWN_IN,Uttar Pradesh
+Sugarcane,GROWN_IN,Maharashtra
+
+Chili,ATTACKED_BY,Aphid
+Chili,ATTACKED_BY,Whitefly
+Chili,CAUSES,Leaf Curl
+Chili,CONTROLLED_BY,Insecticidal Soap
+Chili,GROWN_IN,Andhra Pradesh
+Chili,GROWN_IN,Karnataka
+
+Onion,ATTACKED_BY,Thrips
+Onion,ATTACKED_BY,Root Weevil
+Onion,CAUSES,Leaf Spot
+Onion,CONTROLLED_BY,Crop Rotation
+Onion,GROWN_IN,Maharashtra
+Onion,GROWN_IN,Karnataka
+
+Garlic,ATTACKED_BY,Leaf Miner
+Garlic,ATTACKED_BY,Cutworm
+Garlic,CAUSES,Leaf Spot
+Garlic,CONTROLLED_BY,Neem Oil
+Garlic,GROWN_IN,Odisha
+Garlic,GROWN_IN,Karnataka
+
+Potato,ATTACKED_BY,Red Palm Weevil
+Potato,ATTACKED_BY,White Grub
+Potato,CAUSES,Blight
+Potato,CONTROLLED_BY,Chemical Pesticide A
+Potato,GROWN_IN,Uttar Pradesh
+Potato,GROWN_IN,Bihar
+
+Brinjal,ATTACKED_BY,Aphid
+Brinjal,ATTACKED_BY,Whitefly
+Brinjal,CAUSES,Leaf Curl Virus
+Brinjal,CONTROLLED_BY,Biological Control
+Brinjal,GROWN_IN,West Bengal
+Brinjal,GROWN_IN,Karnataka
+
+Cabbage,ATTACKED_BY,Caterpillar
+Cabbage,ATTACKED_BY,Armyworm
+Cabbage,CAUSES,Leaf Spot
+Cabbage,CONTROLLED_BY,Neem Cake
+Cabbage,GROWN_IN,Kerala
+Cabbage,GROWN_IN,Himachal Pradesh
+
+Cauliflower,ATTACKED_BY,Thrips
+Cauliflower,ATTACKED_BY,Leaf Miner
+Cauliflower,CAUSES,Fungal Blight
+Cauliflower,CONTROLLED_BY,Insecticidal Soap
+Cauliflower,GROWN_IN,Haryana
+Cauliflower,GROWN_IN,Punjab
+
+Carrot,ATTACKED_BY,Root Weevil
+Carrot,ATTACKED_BY,Leafhopper
+Carrot,CAUSES,Leaf Spot
+Carrot,CONTROLLED_BY,Crop Rotation
+Carrot,GROWN_IN,Uttarakhand
+Carrot,GROWN_IN,Himachal Pradesh
+
+Beetroot,ATTACKED_BY,Thrips
+Beetroot,ATTACKED_BY,Cutworm
+Beetroot,CAUSES,Leaf Spot
+Beetroot,CONTROLLED_BY,Biological Control
+Beetroot,GROWN_IN,Uttarakhand
+Beetroot,GROWN_IN,Himachal Pradesh
+
+Peas,ATTACKED_BY,Aphid
+Peas,ATTACKED_BY,Whitefly
+Peas,CAUSES,Mosaic Virus
+Peas,CONTROLLED_BY,Neem Oil
+Peas,GROWN_IN,Uttar Pradesh
+Peas,GROWN_IN,Bihar
+
+Mung Bean,ATTACKED_BY,Leafhopper
+Mung Bean,ATTACKED_BY,Pod Borer
+Mung Bean,CAUSES,Fusarium Wilt
+Mung Bean,CONTROLLED_BY,Crop Rotation
+Mung Bean,GROWN_IN,Madhya Pradesh
+Mung Bean,GROWN_IN,Rajasthan
+
+Black Gram,ATTACKED_BY,Thrips
+Black Gram,ATTACKED_BY,Pod Borer
+Black Gram,CAUSES,Root Rot
+Black Gram,CONTROLLED_BY,Neem Cake
+Black Gram,GROWN_IN,Uttar Pradesh
+Black Gram,GROWN_IN,Rajasthan
+
+Green Gram,ATTACKED_BY,Leaf Miner
+Green Gram,ATTACKED_BY,Pod Borer
+Green Gram,CAUSES,Wilt
+Green Gram,CONTROLLED_BY,Biological Control
+Green Gram,GROWN_IN,Madhya Pradesh
+Green Gram,GROWN_IN,Rajasthan
+
+Lentil,ATTACKED_BY,Thrips
+Lentil,ATTACKED_BY,Leaf Miner
+Lentil,CAUSES,Leaf Spot
+Lentil,CONTROLLED_BY,Neem Oil
+Lentil,GROWN_IN,Uttarakhand
+Lentil,GROWN_IN,Himachal Pradesh
